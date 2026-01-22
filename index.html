@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tags
+  -->
+  <title>Ad Astra</title>
+  <meta name="title" content="Ad Astra">
+  <meta name="description" content="Esta es la web oficial de la Start-Up Uruguaya Ad Astra">
+
+  <!-- 
+    - favicon
+  -->
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - link to AOS for animations
+  -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+  
+</head>
+
+<body>
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header data-aos="fade-down" data-aos-duration="1000">
+    <div class="container">
+
+      <a href="#" class="logo">
+        <img src="./assets/images/logo adastra.png" width="270" height="24" alt="Adex home" class="logo-light">
+        <img src="./assets/images/logo adastra.png" width="270" height="24" alt="Adex home" class="logo-dark">
+      </a>
+
+      <nav class="navbar" data-navbar >
+
+        <div class="navbar-top">
+          <a href="#" class="logo">
+            <img src="./assets/images/logo_adastra.png" width="180" height="24" alt="Adastra logo">
+          </a>
+
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+        <ul class="navbar-list">
+
+          <li>
+            <a href="#" class="navbar-link" >Inicio</a>
+          </li>
+
+          <li>
+            <a href="#services-section" class="navbar-link" >Servicios</a>
+          </li>
+
+          <li>
+            <a href="#about-section" class="navbar-link" >Nosotros</a>
+          </li>
+
+          <li>
+            <a href="#project-section" class="navbar-link" >Proyectos</a>
+          </li>
+
+        </ul>
+
+        <div class="wrapper">
+          <a href="mailto:info@email.com" class="contact-link">info@adastrauy.tech</a>
+
+          <a href="tel:001234567890" class="contact-link">(+598) 93 675 122</a>
+        </div>
+
+        <ul class="social-list">
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-youtube"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+      <a href="./contact.html" class="btn btn-primary">Contacto</a>
+
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+
+    </div>
+  </header>
+
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="section hero has-bg-image" aria-label="home">
+        <div class="container">
+
+          <div class="hero-content" data-aos="fade-right" data-aos-duration="1200">
+
+            <h1 class="h1 hero-title">Impulsamos tu Negocio hacia las Estrellas.</h1>
+
+            <p class="hero-text" data-aos="fade-up-left" data-aos-duration="1000">
+              Somos una compañía creativa centrada en hacer que tu negocio no tenga límites.
+            </p>
+
+            <div class="btn-wrapper">
+
+              <a href="#services-section" class="btn btn-primary" >Explora Ahora</a>
+
+              <a href="./contact.html" class="btn btn-outline">Contáctanos</a>
+
+            </div>
+
+          </div>
+
+          <div class="hero-slider" data-aos="fade-up-left" data-aos-duration="1500">
+
+            <div class="slider-inner">
+              <ul class="slider-container">
+
+                <li class="slider-item">
+
+                  <figure class="img-holder" style="--width: 575; --height: 550;">
+                    <img src="./assets/images/landing_image.png" width="575" height="550" alt="" class="img-cover">
+                  </figure>
+
+                </li> 
+              </ul>
+            </div>
+
+           
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #SERVICE
+      -->
+      <div id="services-section" data-aos="fade-up" data-aos-duration="1200">
+
+        <section class="section service" aria-labelledby="service-label">
+          <div class="container">
+  
+            <p class="section-subtitle" id="service-label" style="color: rgba(197, 4, 197, 0.637);">¿Qué Hacemos?</p>
+  
+            <h2 class="h2 section-title">
+              Ofrecemos servicios especialmente pensados para satisfacerte.
+            </h2>
+  
+            <ul class="grid-list" data-aos="fade-right" data-aos-duration="1300">
+  
+              <li>
+                <div class="service-card">
+  
+                  <div class="card-icon">
+                    <ion-icon name="code" aria-hidden="true"></ion-icon>
+                  </div>
+  
+                  <h3 class="h4 card-title">Desarrollo de Software</h3>
+  
+                  <p class="card-text">
+                    Desarrollamos software a medida para hacer realidad lo que siempre quisiste para tu negocio.
+                  </p>
+  
+                  <a href="#" class="btn-text">
+                    <span class="span">Aprende más</span>
+  
+                    <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                  </a>
+  
+                </div>
+              </li>
+  
+              <li>
+                <div class="service-card">
+  
+                  <div class="card-icon">
+                    <ion-icon name="pencil" aria-hidden="true"></ion-icon>
+                  </div>
+  
+                  <h3 class="h4 card-title">Diseño UX/UI</h3>
+  
+                  <p class="card-text">
+                    Ofrecemos servicios de Diseño UX/UI para ayudarte a hacer que aquello que soñaste se vea increíble.
+                  </p>
+  
+                  <a href="#" class="btn-text">
+                    <span class="span">Aprende más</span>
+  
+                    <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                  </a>
+  
+                </div>
+              </li>
+  
+              <li>
+                <div class="service-card">
+  
+                  <div class="card-icon">
+                    <ion-icon name="person" aria-hidden="true"></ion-icon>
+                  </div>
+  
+                  <h3 class="h4 card-title">Consultoría</h3>
+  
+                  <p class="card-text">
+                    Nuestro equipo te asesorará en cualquier consulta que te pueda surgir relacionada con tu negocio.
+                  </p>
+  
+                  <a href="#" class="btn-text">
+                    <span class="span">Aprende más</span>
+  
+                    <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                  </a>
+  
+                </div>
+              </li>
+  
+              <li>
+                <div class="service-card">
+  
+                  <div class="card-icon">
+                    <ion-icon name="book" aria-hidden="true"></ion-icon>
+                  </div>
+  
+                  <h3 class="h4 card-title">Formación y Capacitación</h3>
+  
+                  <p class="card-text">
+                    Preparamos y formamos a tu equipo para utilizar las herramientas más demandadas del mercado.
+                  </p>
+  
+                  <a href="#" class="btn-text">
+                    <span class="span">Aprende más</span>
+  
+                    <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                  </a>
+  
+                </div>
+              </li>
+  
+            </ul>
+  
+          </div>
+        </section>
+  
+      </div>
+      
+
+
+
+
+      <!-- 
+        - #ABOUT
+      -->
+
+      <section class="about"  aria-labelledby="about-label" >
+        <div class="container">
+
+          <figure class="about-banner"  data-aos="fade-up-right" data-aos-duration="1500">
+            <img src="./assets/images/about-banner.png" width="800" height="580" loading="lazy" alt="about banner"
+              class="w-100">
+          </figure>
+
+          <div class="about-content">
+
+            <p class="section-subtitle" id="about-section" data-aos="fade-down" data-aos-duration="1500">¿por qué elegirnos?</p>
+
+            <h2 class="h2 section-title" data-aos="fade-left" data-aos-duration="1500">
+              Brindamos soluciones para facilitar el día a día de nuestros clientes.
+            </h2>
+
+            <ul>
+
+              <li class="about-item" data-aos="fade-up" data-aos-duration="1500">
+                <div class="accordion-card expanded" data-accordion>
+
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+
+                      <spna class="span h5">Compromiso</spna>
+                    </button>
+                  </h3>
+
+                  <p class="accordion-content">
+                    Estamos dedicados a mantener altos estándares de calidad en nuestro trabajo y a cumplir con las expectativas de nuestros clientes en cada proyecto que emprendemos.
+                  </p>
+
+                </div>
+              </li>
+
+              <li class="about-item" data-aos="fade-up" data-aos-duration="1500">
+                <div class="accordion-card" data-accordion>
+
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+
+                      <spna class="span h5">Innovación</spna>
+                    </button>
+                  </h3>
+
+                  <p class="accordion-content">
+                    Nos esforzamos por ser pioneros en la adopción y promoción de nuevas tecnologías, anticipándonos a las demandas del mercado y liderando el camino hacia el progreso y la innovación.
+                  </p>
+
+                </div>
+              </li>
+
+              <li class="about-item" data-aos="fade-up" data-aos-duration="1500"> 
+                <div class="accordion-card" data-accordion>
+
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+
+                      <spna class="span h5">Colaboración</spna>
+                    </button>
+                  </h3>
+
+                  <p class="accordion-content">
+                    Nos comprometemos a trabajar en estrecha colaboración con nuestros clientes y socios para alcanzar objetivos comunes y superar desafíos juntos.
+                  </p>
+
+                </div>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #FEATURE
+      -->
+
+      <section class="section feature" aria-labelledby="feature-label">
+        <div class="container">
+
+          <figure class="feature-banner" data-aos="fade-left" data-aos-duration="1500">
+            <img src="./assets/images/feature-banner.png" width="800" height="531" loading="lazy" alt="feature banner"
+              class="w-100">
+          </figure>
+
+          <div class="feature-content">
+
+            <p class="section-subtitle" id="feautre-label" data-aos="fade-right" data-aos-duration="1600">Nuestras Soluciones</p>
+
+            <h2 class="h2 section-title" data-aos="fade-down-left" data-aos-duration="1500">
+              Hacemos que la actividad de tu negocio se facilite exponencialmente.
+            </h2>
+
+            <p class="section-text" data-aos="fade-right" data-aos-duration="1400">
+              Nuestras soluciones están especialmente pensadas para que sean amigables e intuitivas así como funcionales, logrando un equilibirio perfecto entre usabilidad y funcionalidad.
+            </p>
+
+            <ul class="feature-list" data-aos="fade-up" data-aos-duration="1400">
+
+              <li>
+                <div class="feature-card">
+
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+
+                  <span class="span">
+                    Aplicaciones Multiplataforma
+                  </span>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="feature-card">
+
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+
+                  <span class="span">
+                    Soluciones a medida
+                  </span>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="feature-card">
+
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+
+                  <span class="span">
+                    Software de Calidad
+                  </span>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="feature-card">
+
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+
+                  <span class="span">
+                    Aplicaciones seguras y altamente escalables
+                  </span>
+
+                </div>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #STATS
+      -->
+
+      <section class="stats" aria-label="our stats">
+        <div class="container" data-aos="fade-up-right" data-aos-duration="1500">
+
+          <ul class="stats-card has-bg-image" style="background-image: url('./assets/images/banner-achievements.jpg')">
+
+            <li>
+              <p class="card-text">
+                <span class="h1">+50</span>
+
+                <spna class="span">Proyectos Completados</spna>
+              </p>
+            </li>
+
+            <li>
+              <p class="card-text">
+                <span class="h1">+70</span>
+
+                <spna class="span">Clientes Felices</spna>
+              </p>
+            </li>
+
+            <li>
+              <p class="card-text">
+                <span class="h1">+15</span>
+
+                <spna class="span">Profesionales Expertos</spna>
+              </p>
+            </li>
+
+            <li>
+              <p class="card-text">
+                <span class="h1">+5</span>
+
+                <spna class="span">Premios Ganados</spna>
+              </p>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #PROJECT
+      -->
+
+      <section class="section project" aria-labelledby="project-label">
+        <div class="container">
+
+          <p class="section-subtitle" id="project-section" data-aos="fade-down-right" data-aos-duration="1500">Nuestros Proyectos</p>
+
+          <h2 class="h2 section-title" data-aos="fade-left" data-aos-duration="1500">
+            Observa alguno de los proyectos exitosos en los que hemos trabajado.
+          </h2>
+
+          <ul class="grid-list" data-aos="fade-right" data-aos-duration="1500">
+
+            <li>
+              <div class="project-card">
+
+                <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                  <img src="./assets/images/ecommerce-banner.jpg" width="560" height="350" loading="lazy"
+                    alt="Ligula tristique quis risus" class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Plataforma E-Commerce</a>
+                  </h3>
+
+                  <p class="card-text">
+                    Proyecto de desarrollo de una plataforma E-Commerce para importante cadena comercial
+                  </p>
+
+                  <ul class="card-meta-list">
+
+                    <li class="card-meta-item">
+                      <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+
+                      <time class="meta-text" datetime="2022-04-14">Octubre 2023</time>
+                    </li>
+
+                    <li class="card-meta-item">
+                      <ion-icon name="code" aria-hidden="true"></ion-icon>
+
+                      <span class="meta-text">Desarrollo</span>
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+            </li>
+
+
+            <li>
+              <div class="project-card">
+
+                <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                  <img src="./assets/images/design-banner.jpg" width="560" height="350" loading="lazy"
+                    alt="Ultricies fusce porta elit" class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Diseño de Landing Page</a>
+                  </h3>
+
+                  <p class="card-text">
+                    Nos encargamos de diseñar por completo el sitio web oficial de importante empresa nacional.
+                  </p>
+
+                  <ul class="card-meta-list">
+
+                    <li class="card-meta-item">
+                      <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+
+                      <time class="meta-text" datetime="2022-02-26">Enero 2024</time>
+                    </li>
+
+                    <li class="card-meta-item">
+                      <ion-icon name="pencil" aria-hidden="true"></ion-icon>
+
+                      <span class="meta-text">Diseño UX/UI</span>
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="project-card">
+
+                <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                  <img src="./assets/images/socialnetwork-banner.jpg" width="560" height="350" loading="lazy"
+                    alt="Nullam id dolor elit id nibh" class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Cosmos: Red Social de Intercambio Cultural</a>
+                  </h3>
+
+                  <p class="card-text">
+                    Estuvimos encargados de desarrollar Cosmos, una plataforma de red social con escala a nivel global para sistemas Windows.
+                  </p>
+
+                  <ul class="card-meta-list">
+
+                    <li class="card-meta-item">
+                      <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+
+                      <time class="meta-text" datetime="2022-03-29">Mayo 2024</time>
+                    </li>
+
+                    <li class="card-meta-item">
+                      <ion-icon name="code" aria-hidden="true"></ion-icon>
+
+                      <span class="meta-text">Desarrollo</span>
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #CTA
+      -->
+
+      <section class="cta" aria-label="call to action">
+        <div class="container">
+
+          <h2 class="h2 section-title">
+            Contáctate con nosotros e impulsa tu negocio a través de nuestros servicios.
+          </h2>
+
+          <a href="./contact.html" class="btn btn-primary">¡Agenda una Entrevista!</a>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer">
+    <div class="container grid-list">
+
+      <div class="footer-brand">
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo_adastra.png" width="200" height="24" alt="Adex home">
+        </a>
+
+        <p class="footer-text">
+          &copy; 2024 Ad Astra. <br> Todos los derechos reservados.
+        </p>
+
+        <ul class="social-list">
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-dribbble"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-youtube"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <ul class="footer-list">
+
+        <li>
+          <p class="h4 footer-list-title">Ponte en Contacto</p>
+        </li>
+
+        <li>
+          <address class="footer-text">
+            Av. Italia 6201, 11500, Departamento de Montevideo
+          </address>
+        </li>
+
+        <li>
+          <a href="mailto:info@email.com" class="footer-link">info@adastrauy.tech</a>
+        </li>
+
+        <li>
+          <a href="tel:001234567890" class="footer-link">(+598) 93 675 122</a>
+        </li>
+
+      </ul>
+
+      <ul class="footer-list">
+
+        <li>
+          <p class="h4 footer-list-title">Enlaces</p>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">Inicio</a>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">Servicios</a>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">Proyectos</a>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">Términos de Uso</a>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">Política de Privacidad</a>
+        </li>
+
+      </ul>
+
+      <div class="footer-list">
+
+        <p class="h4 footer-list-title">Nuestro Newsletter</p>
+
+        <p class="footer-text">
+          Suscríbete a nuestro Newsletter para enterarte de todo, de forma gratuita!.
+        </p>
+
+        <form action="" class="input-wrapper">
+          <input type="email" name="email_address" placeholder="Correo Electrónico" required class="input-field">
+
+          <button type="submit" class="submit-btn">Únete</button>
+        </form>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - ionicon
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+  <!-- 
+    - AOS Script
+  -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>

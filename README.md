@@ -1,0 +1,39 @@
+# Ad Astra website
+
+A two-page static website (a landing page and a contact page) for Ad Astra, a Uruguayan startup. It was built to learn HTML, CSS and JavaScript. The page text is in Spanish.
+
+Live version (GitHub Pages, served from `main`): https://matiiibl.github.io/AdAstraWebsite/
+
+## What's in it
+
+- `index.html`: the landing page, with a hero, services, an "about" accordion, features, a stats banner, project cards, a call to action and a footer.
+- `contact.html`: contact details and a message form.
+- `assets/css/style.css`: the stylesheet, including the orange and purple colour scheme and the contact page layout.
+- `assets/js/script.js`: the mobile menu toggle, the header that changes style on scroll, and the accordion. It also has slider code, but no element on the pages uses it.
+- Scroll animations come from [AOS](https://github.com/michalsnik/aos), icons from [Ionicons](https://ionic.io/ionicons), and the font (Manrope) from Google Fonts. All three load from CDNs.
+
+The site is built on the free [Adex](https://github.com/codewithsadee/adex) template by codewithsadee (MIT licence). The section layout, `script.js` and several images come from the template unchanged. The work done here is the Spanish content, the logo and new images, the colour scheme, the AOS animations and the contact page.
+
+## Running it locally
+
+There is nothing to install or build. Open `index.html` in a browser, or serve the folder:
+
+```sh
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+Without an internet connection the pages still load, but the icons, animations and font are missing, because they come from CDNs.
+
+The contact form sends its data to a [Formspree](https://formspree.io) endpoint, so submitting it sends a real request. The newsletter box in the footer isn't connected to anything.
+
+## Rough edges
+
+- Many links are `#` placeholders: social icons, "Aprende más", project titles, and the terms and privacy links.
+- The `mailto:` and `tel:` links point to placeholder values (`info@email.com`, `001234567890`) instead of the address and number shown. The two pages also show different contact details.
+- The stats and project cards are copy written for the page. Nothing in this repo documents them.
+- Some unused images remain in `assets/images/` (`blog-*.jpg`, `hero-bg.jpg`, `stats-bg.jpg`, `erp-banner.jpg`, `banner-achievements.avif`).
+
+## Licence
+
+MIT, see `LICENSE`.

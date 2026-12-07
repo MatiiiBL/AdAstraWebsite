@@ -31,9 +31,10 @@ The contact form sends its data to a [Formspree](https://formspree.io) endpoint,
 
 - Many links are `#` placeholders: social icons, "Aprende más", project titles, and the terms and privacy links.
 - The `mailto:` and `tel:` links point to placeholder values (`info@email.com`, `001234567890`) instead of the address and number shown. The two pages also show different contact details.
-- The stats and project cards are copy written for the page. Nothing in this repo documents them.
+- Nothing in this repo backs up the figures in the stats banner (+50 projects, +70 clients, +15 professionals, +5 awards) or the project cards.
+- Some template leftovers remain in the HTML: the logo images have the alt text "Adex home", the project images have lorem ipsum alt text, and the project cards' `datetime` attributes keep the template's 2022 dates rather than the dates shown.
 - Some unused images remain in `assets/images/` (`blog-*.jpg`, `hero-bg.jpg`, `stats-bg.jpg`, `erp-banner.jpg`, `banner-achievements.avif`).
 
 ## Licence
 
-MIT, see `LICENSE`.
+MIT, see `LICENSE`. The Adex template is also MIT-licensed: Copyright (c) 2022 Sadee.

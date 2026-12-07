@@ -12,7 +12,7 @@ Live version (GitHub Pages, served from `main`): https://matiiibl.github.io/AdAs
 - `assets/js/script.js`: the mobile menu toggle, the header that changes style on scroll, and the accordion. It also has slider code, but no element on the pages uses it.
 - Scroll animations come from [AOS](https://github.com/michalsnik/aos), icons from [Ionicons](https://ionic.io/ionicons), and the font (Manrope) from Google Fonts. All three load from CDNs.
 
-The site is built on the free [Adex](https://github.com/codewithsadee/adex) template by codewithsadee (MIT licence). The section layout, `script.js` and several images come from the template unchanged. The work done here is the Spanish content, the logo and new images, the colour scheme, the AOS animations and the contact page.
+The site is built on the free [Adex](https://github.com/codewithsadee/adex) template by codewithsadee (MIT licence). The section layout, `script.js` and several images come from the template unchanged. What this repo changes or adds: the Spanish content, the Ad Astra logo and the other images that are not in the template, the colour scheme, the AOS animations, a single hero image in place of the template's slider, and the contact page.
 
 ## Running it locally
 
